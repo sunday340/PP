@@ -1,0 +1,58 @@
+.boxA{
+    background-color:black;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    left: 5px;
+    color:white;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;     
+}
+
+.space{
+    background-color: blueviolet;
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    color: #fff;
+    border-radius:20px;
+    margin-top: 10%;
+    height: 700px;
+    width: 100%;
+    color: white;
+
+}
+
+.msg{
+    background-color:aqua;
+    position: fixed;
+    bottom: 5px;
+    right: 5px;
+    border: 1px thin green;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.jsh{
+    background-color: aquamarine;
+    color: black;
+    border: 1px solid red;
+    height:70%;
+    width: 50%;
+    position: fixed;
+    top:200px;
+    bottom: 100px;
+    left: 310px;
+    right: 100px;
+    align-content:flex-start;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: xx-large;
+    background-image:url(jayru.jpg);
+    background-size: cover;
+
+}
+
+
+
